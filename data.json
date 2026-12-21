@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "rates": {
   "repo": {
    "v": 4.75,
@@ -46,9 +46,9 @@
    "src": "https://www.sab.com/en/personal/prices-of-financing-and-savings-products/"
   },
   "gold24": {
-   "v": 442.37,
-   "date": "2026-12-20",
-   "src": "https://goldpricez.com/sa/24k/gram"
+   "v": 453.0,
+   "date": "2026-12-21",
+   "src": "https://meltvalue.com/sa/sier-al-dhahab"
   },
   "fuel91": {
    "v": 2.18,
