@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "rates": {
   "repo": {
    "v": 4.75,
@@ -19,8 +19,8 @@
   },
   "cpi": {
    "v": 1.7,
-   "date": "2026-10",
-   "src": "https://www.stats.gov.sa/documents/20117/2435267/CPI-Oct+2026-EN.pdf/c2c30be0-d6cf-76df-a421-e9628787ca0b?t=1794389377646"
+   "date": "2026-11",
+   "src": "https://www.stats.gov.sa/documents/20117/2435267/CPI-Nov+2026-EN.pdf/8feb20a8-8b73-53c7-06a1-68327179a589?t=1797140243990"
   },
   "deposit12m": {
    "lo": 2.5,
@@ -46,8 +46,8 @@
    "src": "https://www.sab.com/en/personal/prices-of-financing-and-savings-products/"
   },
   "gold24": {
-   "v": 451.0,
-   "date": "2026-12-22",
+   "v": 448.0,
+   "date": "2026-12-23",
    "src": "https://meltvalue.com/sa/sier-al-dhahab"
   },
   "fuel91": {
