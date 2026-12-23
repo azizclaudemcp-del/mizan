@@ -90,10 +90,10 @@
  "cities": [
   {
    "n": "الرياض",
-   "rent": 3880,
+   "rent": 4030,
    "food": 3300,
    "trans": 650,
-   "util": 644,
+   "util": 658,
    "q": "med"
   },
   {
@@ -106,10 +106,10 @@
   },
   {
    "n": "الخبر",
-   "rent": 2575,
+   "rent": 2751,
    "food": 3100,
    "trans": 600,
-   "util": 632,
+   "util": 483,
    "q": "med"
   },
   {
@@ -122,10 +122,10 @@
   },
   {
    "n": "المدينة المنورة",
-   "rent": 2055,
+   "rent": 2103,
    "food": 2900,
    "trans": 550,
-   "util": 895,
+   "util": 642,
    "q": "low"
   },
   {
@@ -146,8 +146,8 @@
   }
  ],
  "cityMeta": {
-  "date": "2026-09-17",
-  "src": "https://www.numbeo.com/cost-of-living/"
+  "date": "2026-12",
+  "src": "https://www.numbeo.com/cost-of-living/in/Riyadh?displayCurrency=SAR"
  },
  "sukuk": [
   {
